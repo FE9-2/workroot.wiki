@@ -1,6 +1,6 @@
 ## 개요
 
-이 문서는 Albaform 애플리케이션의 API 명세를 설명합니다.
+이 문서는 Alba Form 애플리케이션의 API 명세를 설명합니다.
 
 - **버전**: 1.0.0
 - **설명**: 알바 구인구직 서비스 API
@@ -230,7 +230,7 @@ Authorization: Bearer<access_token>;
   {
     cursor?: number;
     limit: number;
-    orderBy?: "recent" | "rating" | "reviewCount" | "favoriteCount";
+    orderBy?: "mostRecent" | "highestWage" | "mostApplied" | "mostScrapped";
     isPublic?: boolean;
     isRecruiting?: boolean;
   }
@@ -364,7 +364,30 @@ Authorization: Bearer<access_token>;
 - **PATCH** [/{teamId}/forms/{formId}](https://fe-project-albaform.vercel.app/docs/#/Form/UpdateForm)
 - **설명**: 알바 공고를 수정합니다.
 - **인증**: Bearer 토큰 필요
-- **Request Body**: CreateFormBody와 동일 (모든 필드 선택적)
+- **Request Body**:
+  ```typescript
+    {
+      title: string;
+      description: string;
+      location: string;
+      imageUrls: string[];
+      recruitmentStartDate: string;  // ISO 8601
+      recruitmentEndDate: string;    // ISO 8601
+      workStartDate: string;         // ISO 8601
+      workEndDate: string;           // ISO 8601
+      workStartTime: string;
+      workEndTime: string;
+      workDays: string[];
+      isNegotiableWorkDays: boolean;
+      hourlyWage: number;
+      isPublic: boolean;
+      numberOfPositions: number;
+      gender: string;
+      education: string;
+      age: string;
+      preferred: string;
+    }
+  ```
 
 #### 알바 공고 삭제
 
