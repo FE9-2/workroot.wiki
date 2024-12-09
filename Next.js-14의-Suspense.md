@@ -1,5 +1,3 @@
-### **Next.js 14의 `Suspense`**
-
 `Suspense`는 React의 기능으로 비동기 데이터를 렌더링할 때 로딩 상태를 선언적으로 처리할 수 있게 해줍니다. Next.js 14에서 `Suspense`는 **React Server Components (RSC)**와 잘 통합되어 클라이언트와 서버 모두에서 데이터를 효율적으로 로드할 수 있게 해줍니다.
 
 ---
