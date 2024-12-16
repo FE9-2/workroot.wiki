@@ -3,7 +3,7 @@
 - [Albaform API 명세서](Albaform-API-명세서)
 - [Next.js 14의 Suspense](Next.js-14의-Suspense)
 - [React Query로 CRUD 연산 처리하기](React-Query로-CRUD-연산-처리하기)
-- [React Server Component와 Server Actions](React Server Component와 Server Action로 CRUD 구현)
+- [React Server Component와 Server Actions](React-Server-Component와-Server-Action로-CRUD-구현)
 - [React-Intersection-Observer를 사용하기](React-Intersection-Observer를-사용하기)
 - [모달 가이드](모달-가이드)
 
