@@ -1,5 +1,6 @@
 ## 워크루트 위키 목록
 - [Albaform API 명세서](Albaform-API-명세서)
+- [GA 연동 가이드](https://github.com/FE9-2/workroot/wiki/Google-Analytics(GA)-연동-가이드)
 - [Next.js 14의 Suspense](Next.js-14의-Suspense)
 - [React Query로 CRUD 연산 처리하기](React-Query로-CRUD-연산-처리하기)
 - [React Server Component와 Server Actions](React-Server-Component와-Server-Action로-CRUD-구현)
